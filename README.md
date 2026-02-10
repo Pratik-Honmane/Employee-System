@@ -54,7 +54,7 @@ Employee-System
 
 ### 1️⃣ Clone Repository
 
-https://github.com/Pratik-Honmane/Employee-Management-System.git
+https://github.com/Pratik-Honmane/Employee-System.git
 
 
 ### 2️⃣ Open in IntelliJ
